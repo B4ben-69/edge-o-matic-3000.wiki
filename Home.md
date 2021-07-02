@@ -7,3 +7,5 @@ It gives me a better way of detecting oncomming orgasm since my body tends to cl
 
 
 This clench detector permits me to set a higher level edge detection.
+
+The clench detection does not intefere with the normal edge detection routine.
